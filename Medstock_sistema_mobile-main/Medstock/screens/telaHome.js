@@ -1483,17 +1483,9 @@ export default function telaHome({
 
                         return (
 
-                          <TouchableOpacity
-                            key={
-                              `${item?.id || 'item'}-${index}`
-                            }
-                            style={
-                              styles.searchItem
-                            }
-                            activeOpacity={0.75}
-                            onPress={() =>
-                              abrirProduto(item)
-                            }
+                          <View
+                            key={`${item?.id || 'item'}-${index}`}
+                            style={styles.searchItem}
                           >
 
                             <View
@@ -1573,7 +1565,7 @@ export default function telaHome({
                               color={C.muted}
                             />
 
-                          </TouchableOpacity>
+                          </View>
 
                         );
 
